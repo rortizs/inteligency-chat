@@ -1,5 +1,27 @@
 # Intelligent Role-Based Chat
 
+## Quick Start
+
+Open **two terminals** from the project root:
+
+**Terminal 1 — Backend**
+```bash
+cd ia_api_tarea/backend
+pip install -r requirements.txt  # first time only
+python run.py
+```
+Runs at `http://localhost:8000`
+
+**Terminal 2 — Frontend**
+```bash
+cd ia_api_tarea/ia-frontend
+npm install  # first time only
+npm run dev
+```
+Runs at `http://localhost:5173`
+
+---
+
 An extensible chat application where the user selects a role before asking a question, and the system adapts the LLM prompt to respond with the expected tone, depth, and perspective.
 
 This project is designed as a practical foundation for **role-driven conversational AI**, using **FastAPI**, **SQLite**, and **Ollama** for local inference. The current MVP includes a minimal web interface and a modular backend prepared for future channel integrations such as WhatsApp.
